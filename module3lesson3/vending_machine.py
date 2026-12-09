@@ -19,6 +19,8 @@ while True:
 change_due = calculate_change(total_inserted, 25)
 if change_due == 0:
     pass
+
+
 else:
     print(f"This is the change due : {change_due}")
 print("Thank you for your purchase!")
